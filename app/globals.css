@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme {
-  --color-gold: #F59E0B;
-  --color-gold-light: #FCD34D;
+  --color-gold: #00CFFF;
+  --color-gold-light: #67E8F9;
   --color-indigo-brand: #6366F1;
   --color-card: #111111;
   --color-card-hover: #161616;

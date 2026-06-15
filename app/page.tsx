@@ -13,7 +13,7 @@ export default function WelcomePage() {
         {/* Headline */}
         <h1 className="mb-4 text-4xl font-bold tracking-tight text-[#F5F5F5] leading-tight">
           Welcome to the<br />
-          <span className="text-gold">Inner Circle.</span>
+          <span className="text-gold">Legacy Labs Inner Circle.</span>
         </h1>
 
         <p className="mb-8 text-base text-muted leading-relaxed">
